@@ -1,0 +1,13 @@
+{"level":"debug","message":"REGISTER attempt with data: {\"full_name\":\"Oybek\",\"age\":17,\"email\":\"test1@gmail.com\",\"password\":\"mnbvcxz12345\"}"}
+{"level":"warn","message":"REGISTER failed: email already exists: test1@gmail.com"}
+{"level":"error","message":"REGISTER error: ClientError: User already exists ! !"}
+{"level":"debug","message":"LOGIN attempt: test1@gmail.com"}
+{"level":"warn","message":"LOGIN failed: user not found -> test1@gmail.com"}
+{"level":"error","message":"LOGIN error: ClientError: User not found or user already activated !"}
+{"level":"debug","message":"VERIFY request: {\"email\":\"test1@gmail.com\",\"otp\":\"17975\"}"}
+{"level":"warn","message":"VERIFY failed: OTP expired for test1@gmail.com"}
+{"level":"error","message":"VERIFY error: ClientError: OTP expired ! !"}
+{"level":"debug","message":"RESEND_OTP attempt: {\"email\":\"test1@gmail.com\"}"}
+{"level":"info","message":"Code sent to email test1@gmail.com"}
+{"level":"debug","message":"VERIFY request: {\"email\":\"test1@gmail.com\",\"otp\":\"360275\"}"}
+{"level":"error","message":"VERIFY error: data is not defined"}

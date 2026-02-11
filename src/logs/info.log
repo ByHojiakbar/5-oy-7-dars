@@ -1,0 +1,3 @@
+{"level":"warn","message":"REGISTER failed: email already exists: test1@gmail.com"}
+{"level":"error","message":"REGISTER error: ClientError: User already exists ! !"}
+{"level":"info","message":"LOGIN success: test1@gmail.com"}
